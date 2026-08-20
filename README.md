@@ -424,8 +424,7 @@ The rule was designed to evaluate the fields extracted by the custom decoder and
 A controlled test event was generated:
 
 ```bash
-echo 'APP_ALERT: user=admin src_ip=192.168.1.50 action=failed_login msg="Invalid password attempt"' \
->> /var/log/myapp.log
+echo 'ALERT: User admin failed login from 192.168.1.50' | sudo tee -a /var/log/myapp.log
 ```
 
 The event was then tested using:
